@@ -283,8 +283,10 @@ learning snippet as one combined configuration.
 
 ## Interactive quizzes and reference materials
 
-Open the HTML files directly in a browser; no application build or server is
-required. JavaScript must be enabled.
+**The interactive quizzes work only in a web browser with JavaScript enabled.**
+Download or clone the repository and open the HTML files in a browser such as
+Edge, Chrome, Firefox, or Safari; no application build or server is required.
+GitHub's file viewer and editor text previews do not run the quizzes.
 
 | Quiz | Questions | Structure |
 |---|---|---|
